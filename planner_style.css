@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f5f7fa;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background-color: #3f51b5;
+  color: white;
+  padding: 1rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.main-content {
+  flex-grow: 1;
+  max-width: 900px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  width: 100%;
+}
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  background-color: white;
+  padding: 1rem 1.25rem;
+  border-radius: 6px;
+  box-shadow: 0 0 7px rgba(0,0,0,0.05);
+}
+
+.task-form label {
+  font-weight: 600;
+}
+
+.task-form input[type="text"],
+.task-form textarea {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1.5px solid #bbb;
+  border-radius: 4px;
+  transition: border-color 0.2s ease-in-out;
+  resize: vertical;
+}
+
+.task-form input[type="text"]:focus,
+.task-form textarea:focus {
+  border-color: #3f51b5;
+  outline: none;
+}
+
+.task-form .required {
+  color: #d32f2f;
+}
+
+.task-form button {
+  align-self: flex-start;
+  background-color: #3f51b5;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.task-form button:hover {
+  background-color: #303f9f;
+}
+
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.task-card {
+  background-color: white;
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.task-info {
+  flex-grow: 1;
+  margin-right: 1rem;
+  min-width: 0; /* Чтобы текст переносился */
+}
+
+.task-title {
+  font-weight: 700;
+  margin: 0 0 0.35rem 0;
+  word-break: break-word;
+}
+
+.task-desc {
+  margin: 0;
+  white-space: pre-wrap;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.delete-btn {
+  background-color: #d32f2f;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  height: fit-content;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #b71c1c;
+}
+
+/* Адаптивность */
+
+@media (max-width: 600px) {
+  .task-card {
+    flex-direction: column;
+  }
+  .task-info {
+    margin-right: 0;
+    margin-bottom: 0.75rem;
+  }
+  .delete-btn {
+    align-self: flex-end;
+  }
+}

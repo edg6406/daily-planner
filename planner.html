@@ -1,0 +1,42 @@
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ежедневник</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Ежедневник</h1>
+  </header>
+
+  <main class="main-content">
+    <form id="task-form" class="task-form" novalidate>
+      <label for="task-title">Название задачи <span class="required">*</span></label>
+      <input
+        type="text"
+        id="task-title"
+        name="task-title"
+        placeholder="Введите название задачи"
+        required
+      />
+
+      <label for="task-desc">Описание</label>
+      <textarea
+        id="task-desc"
+        name="task-desc"
+        rows="3"
+        placeholder="Введите описание (необязательно)"
+      ></textarea>
+
+      <button type="submit" id="add-task-btn">Добавить</button>
+    </form>
+
+    <section id="tasks-list" class="tasks-list">
+      <!-- Здесь будут появляться задачи в виде карточек -->
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
